@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask, Response, render_template, request, jsonify
 from flask import Flask, render_template, request, redirect, url_for, send_from_directory
 import numpy as np
@@ -30,6 +31,7 @@ cur = conn.cursor()
 # cur.close()
 # conn.close()
 import json
+import utils.transport
 g = geocoder.ip('me')
 #print(f"City: {g.city}, State: {g.state}, Latitude: {g.lat}, Longitude: {g.lng}")
 city = g.city
